@@ -12,11 +12,11 @@ If the URL included is from [YouTube](https://www.youtube.com/) or [Vimeo](https
 
 ```markdown
 ![Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ '16x9')
-```
-```html
+<!-- Output
 <div class="video--16x9">
   <iframe width="560" height="315" src="//.www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
 </div>
+-->
 ```
 
 ### Markdown Rendering Options
