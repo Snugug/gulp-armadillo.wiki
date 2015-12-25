@@ -29,6 +29,8 @@ Armadillo supplies some custom [Nunjucks Filters](https://mozilla.github.io/nunj
 
 ### Filters
 
+The following filters are available.
+
 #### Attributes
 
 The `attributes` filter will read a in a file path passed in (relative to your Gulpfile) and return a JSON representation of that file's [front matter](http://jekyllrb.com/docs/frontmatter/).
@@ -57,6 +59,8 @@ The `date` filter will render the contents passed in to it using the provided [d
 ```
 
 ### Variables
+
+The following variables are available.
 
 #### Today
 
