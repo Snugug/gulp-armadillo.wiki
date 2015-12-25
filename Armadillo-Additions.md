@@ -27,7 +27,9 @@ All of GitHub flavored markdown, as well as smart typographic punctuation (like 
 
 Armadillo supplies some custom [Nunjucks Filters](https://mozilla.github.io/nunjucks/api.html#custom-filters) and some default variables to help make your output _awesome_
 
-### Attributes
+### Filters
+
+#### Attributes
 
 The `attributes` filter will read a in a file path passed in (relative to your Gulpfile) and return a JSON representation of that file's [front matter](http://jekyllrb.com/docs/frontmatter/).
 
@@ -36,7 +38,7 @@ The `attributes` filter will read a in a file path passed in (relative to your G
 <!-- {title: 'Bar', template: '_layout.html'} -->
 ```
 
-### Markdown
+#### Markdown
 
 The `markdown` filter will render the contents passed in using the same [Markdown](#markdown) rendering engine that is used to render pages.
 
@@ -45,7 +47,7 @@ The `markdown` filter will render the contents passed in using the same [Markdow
 <!-- <p>I <em>love</em> <strong>markdown</strong> -->
 ```
 
-### Date
+#### Date
 
 The `date` filter will render the contents passed in to it using the provided [dateformat](https://www.npmjs.com/package/dateformat) mask.
 
@@ -54,11 +56,13 @@ The `date` filter will render the contents passed in to it using the provided [d
 <!-- 2015 -->
 ```
 
-### Today
+### Variables
+
+#### Today
 
 The `today` variable will provide you with current UNIX timestamp at compile time
 
-### Stats
+#### Stats
 
 The `stats` variable will provide you with the Node [stats](https://nodejs.org/api/fs.html#fs_class_fs_stats) output for the page being rendered.
 
