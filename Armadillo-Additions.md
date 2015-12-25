@@ -16,7 +16,7 @@ All of GitHub flavored markdown, as well as smart typographic punctuation (like 
 
 ## Nunjucks
 
-Armadillo supplies some custom [Nunjucks Filters](https://mozilla.github.io/nunjucks/api.html#custom-filters) to help make your output _awesome_
+Armadillo supplies some custom [Nunjucks Filters](https://mozilla.github.io/nunjucks/api.html#custom-filters) and some default variables to help make your output _awesome_
 
 ### Attributes
 
@@ -24,6 +24,7 @@ The `attributes` filter will read a in a file path passed in (relative to your G
 
 ```handlebars
 {{ foo/bar.html|attributes }}
+<!-- {title: 'Bar', template: '_layout.html'} -->
 ```
 
 ### Markdown
@@ -32,7 +33,26 @@ The `markdown` filter will render the contents passed in using the same [Markdow
 
 ```handlebars
 {{ 'I _love_ **markdown**'|markdown }}
+<!-- <p>I <em>love</em> <strong>markdown</strong> -->
 ```
+
+### Date
+
+The `date` filter will render the contents passed in to it using the provided [dateformat](https://www.npmjs.com/package/dateformat) mask.
+
+```handlebars
+{{ 1451056382324|date('YYYY') }}
+<!-- 2015 -->
+```
+
+### Today
+
+The `today` variable will provide you with current UNIX timestamp at compile time
+
+### Stats
+
+The `stats` variable will provide you with the Node [stats](https://nodejs.org/api/fs.html#fs_class_fs_stats) output for the page being rendered.
+
 
 ## Front Matter
 
