@@ -33,3 +33,24 @@ The `markdown` filter will render the contents passed in using the same [Markdow
 ```handlebars
 {{ 'I _love_ **markdown**'|markdown }}
 ```
+
+## Front Matter
+
+Armadillo provides [front matter](http://jekyllrb.com/docs/frontmatter/) as a way of passing variables in to the page you're working on. There are, however, some special front matter variables that you can pass in that will generate unique variables out the other side.
+
+### Listing
+
+The `listing` attribute will generate recursive lists of files (their [stats](https://nodejs.org/api/fs.html#fs_class_fs_stats) info, plus final relative path and front matter) in a provided folder. There are multiple configuration options, the only required one is `folders`. Results are placed in the `listing` variable for you to use.
+
+* `folders` - (**Array** _Required_) Listing of folders to walk. Each set of results will be placed in `listing.{{folder}}` with the `{{folder}}` being the [basename](https://nodejs.org/api/path.html#path_path_basename_p_ext) of that folder. In the example below, you will have `listing.bar` and `listing.baz`
+* `sort` - (**created/modified/published/updated**) One of the provided options. Will sort the listing of files based on one of the provided sorting methods. Not including will default to **alphabetical** sort.
+* `reverse` - (**Boolean**) Whether to reverse the list of files or not.
+
+```yaml
+listing:
+  folders:
+    - bar
+    - baz
+  sort: published
+  reverse: true
+```
