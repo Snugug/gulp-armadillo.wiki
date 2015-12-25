@@ -10,6 +10,15 @@ The Image syntax `![](url)` has been extended to support videos as well, allowin
 
 If the URL included is from [YouTube](https://www.youtube.com/) or [Vimeo](https://vimeo.com/), video embeds will automatically be generated. If an `.mp4` or a a `.webm` is included, `<video>` tags with proper sources will be added. If you have identically named `.mp4` and `.webm` files, it will find them and write your `<source>`s appropriately.
 
+```markdown
+![Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ '16x9')
+```
+```html
+<div class="video--16x9">
+  <iframe width="560" height="315" src="//.www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+</div>
+```
+
 ### Markdown Rendering Options
 
 All of GitHub flavored markdown, as well as smart typographic punctuation (like quotes and dashed) are automatically rendered.
