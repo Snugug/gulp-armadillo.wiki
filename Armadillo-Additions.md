@@ -33,19 +33,33 @@ The following filters are available.
 
 #### Attributes
 
-The `attributes` filter will read a in a file path passed in (relative to your Gulpfile) and return a JSON representation of that file's [front matter](http://jekyllrb.com/docs/frontmatter/).
+The `attributes` filter will read a in a file path passed in (relative to your Gulpfile) and return a JSON representation of that file's [front matter](http://jekyllrb.com/docs/frontmatter/). Useful to use with [`set`](https://mozilla.github.io/nunjucks/templating.html#set) in a loop to get and use a file's attributes. You can also pass in the name of a specific attribute you'd like and it will return just that. 
 
 ```handlebars
 {{ foo/bar.html|attributes }}
 <!-- {title: 'Bar', template: '_layout.html'} -->
 ```
 
-#### Markdown
+```handlebars
+{{ foo/bar.html|attributes('title') }}
+<!-- 'Bar' -->
+```
 
-The `markdown` filter will render the contents passed in using the same [Markdown](#markdown) rendering engine that is used to render pages.
+#### Render
+
+The `render` filter will read a in a file path passed in (relative to your Gulpfile) and return the rendered file (either HTML or Markdown) with the front matter removed. Should be used with the [`safe`](https://mozilla.github.io/nunjucks/templating.html#autoescaping) filter to ensure the HTML is rendered.
 
 ```handlebars
-{{ 'I _love_ **markdown**'|markdown }}
+{{ foo/bar.html|render|safe }}
+<!-- <h1>Hello World, from Bar</h1> -->
+```
+
+#### Markdown
+
+The `markdown` filter will render the contents passed in using the same [Markdown](#markdown) rendering engine that is used to render pages. Should be used with the [`safe`](https://mozilla.github.io/nunjucks/templating.html#autoescaping) filter to ensure the HTML is rendered.
+
+```handlebars
+{{ 'I _love_ **markdown**'|markdown|safe }}
 <!-- <p>I <em>love</em> <strong>markdown</strong> -->
 ```
 
