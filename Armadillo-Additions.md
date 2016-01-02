@@ -45,13 +45,26 @@ The `attributes` filter will read a in a file path passed in (relative to your G
 <!-- 'Bar' -->
 ```
 
+#### Body
+
+The `body` filter will read a in a file path passed in (relative to your Gulpfile) and return the raw (not rendered) content of the file, with that file's front matter removed.
+
+```handlebars
+<!-- <h1>Hello World, from {{file}}</h1> --> <!--(raw)-->
+
+{{ foo/bar.html|body }}
+<!-- <h1>Hello World, from {{file}}</h1> --> <!--(output)-->
+```
+
 #### Render
 
 The `render` filter will read a in a file path passed in (relative to your Gulpfile) and return the rendered file (either HTML or Markdown) with the front matter removed. Should be used with the [`safe`](https://mozilla.github.io/nunjucks/templating.html#autoescaping) filter to ensure the HTML is rendered.
 
 ```handlebars
+<!-- <h1>Hello World, from {{file}}</h1> --> <!--(raw)-->
+
 {{ foo/bar.html|render|safe }}
-<!-- <h1>Hello World, from Bar</h1> -->
+<!-- <h1>Hello World, from Bar</h1> --> <!--(output)-->
 ```
 
 #### Markdown
