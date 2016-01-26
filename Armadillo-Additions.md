@@ -109,6 +109,10 @@ The `listing` attribute will generate recursive lists of files (their [stats](ht
 * `folders` - (**Array** _Required_) Listing of folders to walk. Each set of results will be placed in `listing.{{folder}}` with the `{{folder}}` being the [basename](https://nodejs.org/api/path.html#path_path_basename_p_ext) of that folder. In the example below, you will have `listing.bar` and `listing.baz`
 * `sort` - (**created/modified/published/updated**) One of the provided options. Will sort the listing of files based on one of the provided sorting methods. Not including will default to **alphabetical** sort.
 * `reverse` - (**Boolean**) Whether to reverse the list of files or not.
+* `ignore` - (**Array of Objects**) Files to ignore based on given frontmatter attribute (_v2.4+_). Object should have the following keys:
+  * `attribute` - (**String** _Required_) Name of attribute being looked for.
+  * `operator` - (**has/missing/is/is not/gt/lt/gte/lte** _Required_) One of the provided options. `has` will ignore if attribute is present, `missing` will ignore if attribute is not present, `is` will ignore if attribute's value equals _value_, `is not` will ignore if attribute's value does not equal _value_, `gt` will ignore if attribute's value is greater than _value_, `lt` will ignore if attribute's value is less than _value_, `gte` will ignore if attribute's value is greater than or equal to _value_, and `lte` will ignore if attribute's value is less than or equal to _value_.
+  * `value` - (**Mixed**) The _value_ looked for by _operator_. _Required_ if _operator_ is not `has` or `missing`.
 
 ```yaml
 listing:
