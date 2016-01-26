@@ -121,4 +121,8 @@ listing:
     - baz
   sort: published
   reverse: true
+  ignore:
+    - attribute: draft
+      operator: is
+      value: true
 ```
