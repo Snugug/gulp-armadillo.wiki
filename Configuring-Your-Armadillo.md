@@ -61,3 +61,5 @@ Options control how some of Armadillo's internal tasks behave.
 ### Tasks
 
 Tasks let you control how the `watch`, `build`, `dist`, `deploy`, and `serve` tasks behave. Except for `watch`, each key corresponds with a step in that task's process and each value is an **Array** of task names to run. The `watch` task consists only of an **Array** of task names to run.
+
+New in **v2.6**, `build`, `dist`, `deploy`, and `serve` can optionally take an array (with single level nested arrays) to define what is run with unlimited groupings. Custom groupings can also be made by creating custom `key`s as is the default.
