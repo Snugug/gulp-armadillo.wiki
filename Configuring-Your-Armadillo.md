@@ -39,7 +39,12 @@ Assets are items you want copied around without any of Armadillo's transformatio
 
 ### Variables
 
+**v2.5+**
+
 Variables are templating variables that will be available to all pages under the `global` namespace in the templates. By default, all environment variables will be available under the `global.env` namespace. All environment variables passed in via flags (`--NODE_ENV=deploy`, for instance) will be available under this environment variable.
+
+
+
 ### Options
 
 Options control how some of Armadillo's internal tasks behave.
