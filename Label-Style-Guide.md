@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/Snugug/gulp-armadillo/wiki/labels.png?8e1039ff-8170-4b03-bf09-ef06c020499e)](https://github.com/Snugug/gulp-armadillo/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/Snugug/gulp-armadillo/wiki/labels.png?5756f3ac-bbc2-4047-828c-ca41e16fc164)](https://github.com/Snugug/gulp-armadillo/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
@@ -11,6 +11,11 @@ Section of Armadillo that this issue belongs to.
 * `html`
 * `markdown`
 * `server`
+* `images`
+* `copy`
+* `optimization`
+* `build`
+* `watch`
 
 ## Problem
 
@@ -30,6 +35,7 @@ Issues that affect a user's comprehension or overall enjoyment of Armadillo.
 * `user experience`
 * `developer experience`
 * `performance`
+* `documentation`
 
 ## Environment
 
