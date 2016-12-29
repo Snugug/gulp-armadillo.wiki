@@ -53,14 +53,13 @@ npm install -g yo generator-armadillo
 
 ## Setup
 
-If you have the [Yeoman Generator](#optional-yeoman-generator-install] installed, setup is a breeze! From your command line, run `yo armadillo` and follow the Armadillo's instructions! Then, you're all set!
+If you have the [Yeoman Generator](#optional-yeoman-generator-install) installed, setup is a breeze! From your command line, run `yo armadillo` and follow the Armadillo's instructions! Then, you're all set!
 
 Otherwise, by default, the following folder structure should be used:
 
 ```desktop
 |-- Gulpfile.js
 |-- package.json
-|-- bower.json
 |-- pages
 |-- templates
 |-- sass
@@ -89,9 +88,9 @@ require('gulp-armadillo')(gulp);
 
 That's it!
 
-### package.json and bower.json
+### package.json
 
-These are your [NPM](https://docs.npmjs.com/files/package.json) and Bower config files. Configure them to your liking, but be sure to require both Gulp and Gulp Armadillo in your `package.json`'s dependencies!
+Your [NPM](https://docs.npmjs.com/files/package.json) config files. Configure to your liking, but be sure to require both Gulp and Gulp Armadillo in your `package.json`'s dependencies!
 
 ```shell
 npm install gulp gulp-armadillo --save-dev
