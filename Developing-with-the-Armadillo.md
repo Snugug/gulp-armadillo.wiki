@@ -14,22 +14,22 @@ Before we get started, the following items need to be installed on your computer
 2. [NVM](https://github.com/creationix/nvm) - Install by running `brew install nvm` in your terminal.
 3. Run `touch ~/.bash_profile`, then `open ~/.bash_profile`. This will create and open a file that allows your terminal to be set up. If you know you are running a different terminal, open that terminal's profile file (for instance, ZSH's file is `~/.zshrc`).
 4. Add the following to your `~/.bash_profile` file: `export NVM_DIR=~/.nvm` `source $(brew --prefix nvm)/nvm.sh`, each on separate lines. Save the file, close your terminal, and restart it.
-5. [Node.js](https://nodejs.org/) - Install by running `nvm install v4.2` in your terminal.
-6. Add `nvm use v4.2` on a new line to the same file you edited in Step 3. Save, close, and re-open your terminal
+5. [Node.js](https://nodejs.org/) - Install by running `nvm install v6` in your terminal.
+6. Add `nvm use v6` on a new line to the same file you edited in Step 3. Save, close, and re-open your terminal
 
 #### Windows Computer
 
 1. [NVM for Windows](https://github.com/coreybutler/nvm-windows)
-2. [Node.js](https://nodejs.org/) - Install by running `nvm install v4.2` in your terminal.
-3. Run `nvm use v4.2` to start Node when you want to use it
+2. [Node.js](https://nodejs.org/) - Install by running `nvm install v6` in your terminal.
+3. Run `nvm use v6` to start Node when you want to use it
 
 #### Linux Computer
 
 1. [NVM](https://github.com/creationix/nvm) - Check to see if it's installed by running `nvm -h`
 2. Run `touch ~/.bash_profile`, then `open ~/.bash_profile`. This will create and open a file that allows your terminal to be set up. If you know you are running a different terminal, open that terminal's profile file (for instance, ZSH's file is `~/.zshrc`).
 3. Add the following to your `~/.bash_profile` file: `export NVM_DIR=~/.nvm` `source $(brew --prefix nvm)/nvm.sh`, each on separate lines. Save the file, close your terminal, and restart it.
-4. [Node.js](https://nodejs.org/) - Install by running `nvm install v4.2` in your terminal.
-5. Add `nvm use v4.2` on a new line to the same file you edited in Step 2. Save, close, and re-open your terminal
+4. [Node.js](https://nodejs.org/) - Install by running `nvm install v6` in your terminal.
+5. Add `nvm use v6` on a new line to the same file you edited in Step 2. Save, close, and re-open your terminal
 
 #### Optional Gulp Install
 
