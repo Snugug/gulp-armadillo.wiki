@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/Snugug/gulp-armadillo/wiki/labels.png?fbe39165-d82d-494a-9080-05494dc97eae)](https://github.com/Snugug/gulp-armadillo/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/Snugug/gulp-armadillo/wiki/labels.png?886a2736-811a-4dd0-ac91-52c470a35b32)](https://github.com/Snugug/gulp-armadillo/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
