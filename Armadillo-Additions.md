@@ -6,14 +6,12 @@ Markdown is fantastic, and Armadillo supports all of [GitHub Flavored Markdown](
 
 ### Multimedia Embedding
 
-The Image syntax `![](url)` has been extended to support videos as well, allowing for easy multimedia embedding. Adding in the optional [title](https://daringfireball.net/projects/markdown/syntax#img) attribute will create a wrapping `<div>` with a class of `video--{{title}}`. This will allow you to do things like create [intrinsic ratios](https://github.com/at-import/toolkit#intrinsic-ratios) for embedded videos.
-
-If the URL included is from [YouTube](https://www.youtube.com/) or [Vimeo](https://vimeo.com/), video embeds will automatically be generated. If an `.mp4` or a a `.webm` is included, `<video>` tags with proper sources will be added. If you have identically named `.mp4` and `.webm` files, it will find them and write your `<source>`s appropriately.
+A new video syntax `@[url]` has been added to support embedding videos. If the URL included is from [YouTube](https://www.youtube.com/) or [Vimeo](https://vimeo.com/), video embeds will automatically be generated, wrapped in `<div class="flexible-video">` for making flexible with [intrinsic ratios](https://github.com/at-import/toolkit#intrinsic-ratios). If an `.mp4` or a a `.webm` is included, `<video>` tags with proper sources will be added.
 
 ```markdown
-![Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ '16x9')
+@[https://www.youtube.com/watch?v=dQw4w9WgXcQ]
 <!-- Output
-<div class="video--16x9">
+<div class="flexible-video">
   <iframe width="560" height="315" src="//.www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
 </div>
 -->
@@ -69,16 +67,16 @@ The `render` filter will read a in a file path passed in (relative to your Gulpf
 
 #### Markdown
 
-The `markdown` filter will render the contents passed in using the same [Markdown](#markdown) rendering engine that is used to render pages. Should be used with the [`safe`](https://mozilla.github.io/nunjucks/templating.html#autoescaping) filter to ensure the HTML is rendered.
+The `markdown` filter will render the contents passed in using the same [Markdown](#markdown) rendering engine that is used to render pages.
 
 ```handlebars
-{{ 'I _love_ **markdown**'|markdown|safe }}
+{{ 'I _love_ **markdown**'|markdown }}
 <!-- <p>I <em>love</em> <strong>markdown</strong> -->
 ```
 
 #### Date
 
-The `date` filter will render the contents passed in to it using the provided [dateformat](https://www.npmjs.com/package/dateformat) mask.
+The `date` filter will render the contents passed in to it using the provided [dateformat](https://www.npmjs.com/package/dateformat) mask. Can also pass it `'now'` to use the current timestamp.
 
 ```handlebars
 {{ 1451056382324|date('YYYY') }}
@@ -88,10 +86,6 @@ The `date` filter will render the contents passed in to it using the provided [d
 ### Variables
 
 The following variables are available.
-
-#### Today
-
-The `today` variable will provide you with current UNIX timestamp at compile time
 
 #### Stats
 
