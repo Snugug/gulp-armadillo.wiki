@@ -1,6 +1,6 @@
 ## Pre Setup
 
-Before we get started, the following items need to be installed on your computer. You will need Git and Node 4.2 or better on your computer to run Armadillo. There are some optional installs as well, if you'd like.
+Before we get started, the following items need to be installed on your computer. You will need Git and Node 6 or better on your computer to run Armadillo. There are some optional installs as well, if you'd like.
 
 ### Installing Git
 
