@@ -55,20 +55,24 @@ npm install -g yo generator-armadillo
 
 If you have the [Yeoman Generator](#optional-yeoman-generator-install) installed, setup is a breeze! From your command line, run `yo armadillo` and follow the Armadillo's instructions! Then, you're all set!
 
-Otherwise, by default, the following folder structure should be used:
+Otherwise, by default, the following folder structure should be used. Items with a `*` are optional. Items ending in `/` are folders:
 
 ```desktop
 |-- Gulpfile.js
+|-- config/
+  |-- default.js
 |-- package.json
-|-- pages
-|-- templates
-|-- sass
-|-- js
-|-- images
-|-- videos
-|-- audio
-|-- fonts
-|-- documents
+|-- pages/
+|-- templates/
+|-- sass/
+|-- js/
+|-- images/
+|-- videos/
+|-- audio/
+|-- fonts/
+|-- documents/
+|-- CNAME*
+|-- manifest.json*
 ```
 
 ### Gulpfile.js
