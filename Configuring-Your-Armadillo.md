@@ -30,4 +30,11 @@ There are a bunch of different top-level settings for you to play with:
 **Armadillo Config**
 * `folders` - The folders Armadillo looks for to read and write files
 * `sourcemaps` - Settings for sourcemaps, whether to enable them and what directory to write them to (relative to file output)
+* `sw` - Settings for configuring automatic [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) generation (as powered by [sw-precache](https://github.com/GoogleChrome/sw-precache)).
+  * `sw.file` - String file name for service worker
+  * `sw.extensions` - Array of string file extensions (without leading `.`) to cache
+  * `sw.browser.include` - Boolean whether or not to automatically include service worker registration in rendered JavaScript file
+  * `sw.browser.notify` - Boolean whether or not to display to the user about service worker registration/update (a little experimental at the moment)
+  * `sw.browser.updated` - String to use describing that new or updated content is available from the service worker
+  * `sw.browser.offline` - String to use describing that a user has gone offline
 * `tasks` - Gulp tasks to run for each given key task. Each task is an array with a combination of strings (for single tasks) and arrays of strings (for parallel tasks), with each grouping being run in series.
