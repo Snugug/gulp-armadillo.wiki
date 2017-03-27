@@ -38,3 +38,5 @@ There are a bunch of different top-level settings for you to play with:
   * `sw.browser.updated` - String to use describing that new or updated content is available from the service worker
   * `sw.browser.offline` - String to use describing that a user has gone offline
 * `tasks` - Gulp tasks to run for each given key task. Each task is an array with a combination of strings (for single tasks) and arrays of strings (for parallel tasks), with each grouping being run in series.
+* `replace` - Supported string replacements to be run. Each replace has a `find` and a `replace` option to be set to strings
+  * `base` - Replaces the contents of `<base href="${find}">` to `<base href="${replace}">`. By default, only runs on deployments. Useful for developing with absolute paths locally and on GitHub Pages and allowing GitHub Pages to find the correct URLs. Do not include `${}`
